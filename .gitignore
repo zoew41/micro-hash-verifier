@@ -1,0 +1,12 @@
+# zoew41 local ignores (8bc429)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+coverage.xml
+.ruff_cache/
